@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No Better Burger</title>
+  <meta name="description" content="No Better Burger offers pop-ups, catering, and private event food service with burgers, tacos, fries, and crowd-pleasing comfort food." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --red:#dc2626;
+      --red-dark:#b91c1c;
+      --text:#171717;
+      --muted:#666;
+      --border:#e5e5e5;
+      --light:#fafafa;
+      --dark:#171717;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--text);
+      background:#fff;
+      line-height:1.5;
+    }
+    a{text-decoration:none;color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:0 24px}
+    header{
+      position:sticky;top:0;z-index:10;
+      background:rgba(255,255,255,.95);
+      backdrop-filter:blur(8px);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:18px 0;
+    }
+    .brand-title{font-size:1.6rem;font-weight:900;letter-spacing:-.03em}
+    .brand-sub{font-size:.9rem;color:var(--muted)}
+    .nav-links{display:flex;gap:24px;font-size:.95rem;font-weight:600}
+    .nav-links a:hover{color:var(--red)}
+    .hero{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;
+      padding:80px 0;
+    }
+    .pill{
+      display:inline-block;padding:8px 16px;border-radius:999px;
+      background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;font-weight:700;font-size:.9rem;
+      margin-bottom:20px;
+    }
+    h1{
+      margin:0;
+      font-size:clamp(2.5rem,5vw,4.5rem);
+      line-height:1;
+      letter-spacing:-.04em;
+    }
+    .lead{
+      font-size:1.1rem;color:#404040;max-width:620px;margin-top:24px;
+    }
+    .buttons{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px}
+    .btn{
+      display:inline-block;padding:14px 22px;border-radius:18px;font-weight:700;
+    }
+    .btn-primary{background:var(--red);color:#fff}
+    .btn-primary:hover{background:var(--red-dark)}
+    .btn-secondary{border:1px solid #cfcfcf}
+    .btn-secondary:hover{border-color:#888}
+    .card{
+      background:var(--light);
+      border:1px solid var(--border);
+      border-radius:28px;
+      padding:28px;
+      box-shadow:0 1px 2px rgba(0,0,0,.04);
+    }
+    .eyebrow{
+      font-size:.8rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#737373;
+      margin-bottom:14px;
+    }
+    .fav-item{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:16px;border:1px solid var(--border);border-radius:18px;background:#fff;margin-bottom:14px;
+      font-size:1.05rem;
+    }
+    .section-light{
+      background:var(--light);
+      border-top:1px solid var(--border);
+      border-bottom:1px solid var(--border);
+    }
+    section{padding:72px 0}
+    h2{
+      margin:0 0 12px 0;
+      font-size:clamp(2rem,3vw,3rem);
+      line-height:1.1;
+      letter-spacing:-.03em;
+    }
+    .section-text{max-width:720px;color:#4a4a4a}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .menu-card{
+      background:#fff;border:1px solid var(--border);border-radius:28px;padding:28px;
+      box-shadow:0 1px 2px rgba(0,0,0,.04);
+    }
+    .menu-card h3{margin:0 0 8px;font-size:1.7rem}
+    .muted{color:#666}
+    .menu-row{display:flex;justify-content:space-between;gap:16px;margin-top:18px}
+    .small{font-size:.95rem;color:#737373;margin-top:8px}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .chip{
+      padding:10px 14px;border-radius:999px;background:#fff;border:1px solid #fecaca;font-size:.9rem;font-weight:600;
+    }
+    .dark-section{background:var(--dark);color:#fff}
+    .dark-section .section-text{color:#d4d4d4}
+    .dark-card{
+      background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+      border-radius:28px;padding:28px;
+    }
+    footer{
+      border-top:1px solid var(--border);
+      padding:28px 0 36px;
+    }
+    .footer{
+      display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
+    }
+    @media (max-width: 850px){
+      .hero,.grid-2{grid-template-columns:1fr}
+      .nav-links{display:none}
+      section{padding:56px 0}
+      .hero{padding:56px 0}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div>
+        <div class="brand-title">No Better Burger</div>
+        <div class="brand-sub">Simply Better</div>
+      </div>
+      <nav class="nav-links">
+        <a href="#menu">Menu</a>
+        <a href="#catering">Catering</a>
+        <a href="#popups">Pop-Ups</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div>
+        <div class="pill">Pop-Ups • Catering • Private Events</div>
+        <h1>Burgers that bring people back.</h1>
+        <p class="lead">
+          No Better Burger serves up bold flavor, crowd-pleasing comfort food, and a pop-up experience people remember.
+          Book us for private events, community activations, and catering.
+        </p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#contact">Book No Better Burger</a>
+          <a class="btn btn-secondary" href="#menu">View Menu</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="eyebrow">Fan Favorites</div>
+        <div class="fav-item"><strong>Cheeseburger</strong><strong>$10</strong></div>
+        <div class="fav-item"><strong>3 Tacos</strong><strong>$10</strong></div>
+        <div class="fav-item"><strong>Fries</strong><strong>$3</strong></div>
+        <div class="fav-item"><strong>Combo</strong><strong>$15</strong></div>
+      </div>
+    </section>
+
+    <section id="menu" class="section-light">
+      <div class="container">
+        <h2>Menu</h2>
+        <p class="section-text">
+          Straight-up comfort food with real flavor. Perfect for pop-ups, school events, parties, and community gatherings.
+        </p>
+
+        <div class="grid-2" style="margin-top:32px;">
+          <div class="menu-card">
+            <h3>Burgers</h3>
+            <p class="muted">Beef, turkey, or Beyond. Served with cheese and classic toppings.</p>
+            <div class="menu-row"><span>Cheeseburger</span><strong>$10</strong></div>
+            <div class="small">Cheese, mayo, mustard, lettuce, tomato, pickles, onions</div>
+            <div class="menu-row"><span>Combo</span><strong>$15</strong></div>
+            <div class="small">Burger + fries + drink</div>
+          </div>
+
+          <div class="menu-card">
+            <h3>Tacos &amp; Fries</h3>
+            <p class="muted">Fast favorites that always hit.</p>
+            <div class="menu-row"><span>Taco</span><strong>$4</strong></div>
+            <div class="small">Beef, turkey, or Beyond with lettuce, cheese, tomatoes, and taco sauce</div>
+            <div class="menu-row"><span>3 Tacos</span><strong>$10</strong></div>
+            <div class="menu-row"><span>Fries</span><strong>$3</strong></div>
+            <div class="menu-row"><span>Drink</span><strong>$2–$3</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catering">
+      <div class="container grid-2">
+        <div>
+          <h2>Catering &amp; Private Events</h2>
+          <p class="section-text">
+            From school events to birthday parties to community activations, No Better Burger brings quality food and strong presentation to every setup.
+          </p>
+          <div class="card" style="background:#fef2f2;border-color:#fecaca;margin-top:24px;">
+            <div style="font-weight:800;color:#b91c1c;">Great for:</div>
+            <div class="chips">
+              <span class="chip">Birthdays</span>
+              <span class="chip">School Events</span>
+              <span class="chip">Corporate Lunches</span>
+              <span class="chip">Community Events</span>
+              <span class="chip">Private Parties</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card">
+          <h3>Booking Info</h3>
+          <p class="muted">Ready to book? Reach out with your event date, guest count, and location.</p>
+
+          <div style="margin-top:22px;">
+            <div class="small" style="margin-top:0;">Email</div>
+            <div style="font-weight:700;">nobetterburger@gmail.com</div>
+          </div>
+          <div style="margin-top:18px;">
+            <div class="small" style="margin-top:0;">Instagram</div>
+            <div style="font-weight:700;">@nobetterburger</div>
+          </div>
+          <div style="margin-top:18px;">
+            <div class="small" style="margin-top:0;">What to include</div>
+            <div style="font-weight:700;">Date • Location • Guest Count • Type of Event</div>
+          </div>
+
+          <a class="btn btn-primary" style="margin-top:26px;" href="mailto:nobetterburger@gmail.com?subject=Booking%20Inquiry%20for%20No%20Better%20Burger">Send Booking Inquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="popups" class="dark-section">
+      <div class="container grid-2" style="align-items:center;">
+        <div>
+          <h2>Follow the Pop-Ups</h2>
+          <p class="section-text">
+            Catch upcoming drops, event dates, and behind-the-scenes content on Instagram.
+          </p>
+        </div>
+        <div class="dark-card">
+          <div class="eyebrow" style="color:#a3a3a3;">Stay Connected</div>
+          <div style="font-size:1.7rem;font-weight:800;">@nobetterburger</div>
+          <p class="section-text" style="margin-top:12px;">
+            Pop-up locations, menu updates, and booking announcements all in one place.
+          </p>
+          <a class="btn btn-primary" style="margin-top:12px;" href="https://instagram.com/nobetterburger">Visit Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container footer">
+      <div>
+        <div class="brand-title" style="font-size:1.25rem;">No Better Burger</div>
+        <div class="brand-sub">Pop-Ups • Catering • Private Events</div>
+      </div>
+      <div class="brand-sub">Contact: nobetterburger@gmail.com</div>
+    </div>
+  </footer>
+</body>
+</html>
